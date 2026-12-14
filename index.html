@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>หน้าแรก | Portfolio อรัญญา พรมศร</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{blush:'#FFF4F7',rose:'#C23A6F',plum:'#3A2740',lav:'#EDE4FA',petal:'#FBD5E3'},fontFamily:{serif:['"Noto Serif Thai"','serif'],sans:['Sarabun','sans-serif']}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-blush text-plum font-sans antialiased">
+
+<!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-blush/90 backdrop-blur border-b border-rose/20">
+ <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+  <a href="index.html" class="font-serif font-bold text-lg">อรัญญา พรมศร</a>
+  <button id="mb" class="md:hidden p-2 text-2xl" aria-label="เปิดเมนู">☰</button>
+  <ul id="menu" class="hidden md:flex absolute md:static top-16 left-0 right-0 bg-blush md:bg-transparent flex-col md:flex-row p-4 md:p-0 gap-1 text-sm font-medium">
+   <li><a href="index.html" class="block px-4 py-2 rounded-full bg-rose text-white">หน้าแรก</a></li>
+   <li><a href="about.html" class="block px-4 py-2 rounded-full hover:bg-rose/10">ประวัติส่วนตัว</a></li>
+   <li><a href="projects.html" class="block px-4 py-2 rounded-full hover:bg-rose/10">ผลงาน</a></li>
+   <li><a href="activities.html" class="block px-4 py-2 rounded-full hover:bg-rose/10">กิจกรรมและเกียรติบัตร</a></li>
+   <li><a href="contact.html" class="block px-4 py-2 rounded-full hover:bg-rose/10">ติดต่อ</a></li>
+  </ul>
+ </nav>
+</header>
+
+<main>
+<!-- ===== HERO ===== -->
+<section class="max-w-6xl mx-auto px-4 py-12 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+ <div>
+  <p class="text-rose font-semibold mb-3">Portfolio สำหรับยื่นสมัคร TCAS รอบ 1</p>
+  <h1 class="font-serif text-4xl md:text-6xl font-bold leading-tight">อรัญญา พรมศร</h1>
+  <p class="mt-4 text-lg">นักเรียนชั้นมัธยมศึกษาปีที่ 5 โรงเรียนอุดมศึกษาพัฒนาการ รัชดา</p>
+  <p class="mt-4 text-lg">&nbsp;แผนการเรียน วิทยาศาสตร์-คณิตศาสตร์-ภาษาอังกฤษ (IEP)</p>
+<p class="mt-1 text-lg">เป้าหมาย: คณะศึกษาศาสตร์ สาขาวิชาเอกการสอนวิทยศาสตร์และการสอนคณิตศาสตร์ (กศ.บ.)</p>
+  <p class="mt-5 max-w-md text-plum/80">ชอบการสอนผู้อื่นและเรียนรู้ในรายวิชาคณิตศาสตร์และคณิตศาสตร์เป็นอย่างมาก จึงต้องการเข้าศึกษาต่อในคณะนี้</p>
+  <div class="mt-8 flex flex-wrap gap-3">
+   <a href="projects.html" class="px-6 py-3 rounded-full bg-rose text-white font-semibold hover:bg-plum transition">ดูผลงาน</a>
+   <a href="contact.html" class="px-6 py-3 rounded-full border-2 border-plum font-semibold hover:bg-plum hover:text-white transition">ติดต่อฉัน</a>
+  </div>
+ </div>
+ <div class="relative">
+  <div class="absolute -inset-3 bg-petal rounded-[2.5rem] rotate-3"></div>
+  <!-- [IMG-01] เปลี่ยนเป็นรูปโปรไฟล์ของคุณ: images/profile.jpg -->
+  <img src="images/รูปportfolio  (1).jpg" alt="รูปโปรไฟล์นักเรียน" class="relative w-full aspect-square object-cover rounded-[2rem]">
+ </div>
+</section>
+
+<!-- ===== ผลงานเด่น ===== -->
+<section class="bg-lav py-16">
+ <div class="max-w-6xl mx-auto px-4">
+  <div class="flex items-end justify-between mb-8">
+   <h2 class="font-serif text-3xl font-bold">ผลงานเด่น&nbsp;</h2>
+   <a href="projects.html" class="text-rose font-semibold underline underline-offset-4">ดูผลงานทั้งหมด</a>
+  </div>
+  <div class="grid sm:grid-cols-3 gap-6">
+   <a href="projects.html" class="group bg-white rounded-2xl overflow-hidden shadow-sm">
+    <!-- [IMG-02] เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 1: images/project1.jpg (ใช้รูปเดียวกับ IMG-06) -->
+    <img src="images/IMG_8965.JPG" alt="ระบบกรองน้ำจากวัสดุธรรมชาติ" class="w-full aspect-video object-cover">
+    <div class="p-5"><h3 class="font-semibold">พิธีกรดำเนินงานวันคริสมาส&nbsp;</h3>
+      <p class="text-sm mt-1 text-plum/70">เป็นพิธีกรดำเนินการในวันคริสมาส&nbsp;</p>
+    </div>
+   </a>
+   <a href="projects.html" class="group bg-white rounded-2xl overflow-hidden shadow-sm">
+    <!-- [IMG-03] เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 2: images/project2.jpg (ใช้รูปเดียวกับ IMG-07) -->
+    <img src="images/IMG_9124.jpg" alt="แอปติดตามการแยกขยะ" class="w-full aspect-video object-cover">
+    <div class="p-5"><h3 class="font-semibold">Workshop มหาวิทยาลัยธรรมศาสตร์&nbsp;</h3>
+      <p class="text-sm mt-1 text-plum/70">Workshop เข้าชมร่างอาจารย์ใหญ่&nbsp;</p>
+      <p class="text-sm mt-1 text-plum/70">วิทยาลัยแพทยศาสตร์นานาชาติจุฬาภรณ์ (CICM)</p>
+    </div>
+   </a>
+   <a href="projects.html" class="group bg-white rounded-2xl overflow-hidden shadow-sm">
+    <!-- [IMG-04] เปลี่ยนเป็นรูปหน้าปกผลงานชิ้นที่ 3: images/project3.jpg (ใช้รูปเดียวกับ IMG-09) -->
+    <img src="images/IMG_1380.JPG" alt="นิทรรศการภาพถ่ายชุมชน" class="w-full aspect-video object-cover">
+    <div class="p-5"><h3 class="font-semibold">Workshop มหาวิทยาลัยศรีนครินทรวิโรฒ&nbsp;</h3>
+      <p class="text-sm mt-1 text-plum/70">ได้เข้าร่วมกิจกรรมในการผ่ากบ ภาคชีววิทยา&nbsp;</p>
+      <p class="text-sm mt-1 text-plum/70">&nbsp;คณะวิทยาศาสตร์&nbsp; มหาวิทยาลัยศรีนครินทรวิโรฒ</p>
+    </div>
+   </a>
+  </div>
+ </div>
+</section>
+</main>
+
+<!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-plum text-white/90 py-8 text-sm">
+ <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row justify-between gap-2">
+  <p>© 2026 อรัญญา พรมศร | Student Portfolio</p>
+  <p>31926@tupr.ac.th&nbsp;</p>
+ </div>
+</footer>
+
+<script>
+document.getElementById('mb').onclick=()=>{const m=document.getElementById('menu');m.classList.toggle('hidden');m.classList.toggle('flex')};
+const FB='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#FBD5E3"/><text x="50%" y="50%" text-anchor="middle" fill="#3A2740" font-size="28">ใส่รูปของคุณที่นี่</text></svg>');
+document.querySelectorAll('img').forEach(i=>{const f=()=>{if(i.src!==FB)i.src=FB};i.addEventListener('error',f);if(i.complete&&i.naturalWidth===0)f()});
+</script>
+</body>
+</html>

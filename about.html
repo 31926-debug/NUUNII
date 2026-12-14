@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ประวัติส่วนตัว | Portfolio สมหญิง ใจดี</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{blush:'#FFF4F7',rose:'#C23A6F',plum:'#3A2740',lav:'#EDE4FA',petal:'#FBD5E3'},fontFamily:{serif:['"Noto Serif Thai"','serif'],sans:['Sarabun','sans-serif']}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-blush text-plum font-sans antialiased">
+
+<!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-blush/90 backdrop-blur border-b border-rose/20">
+ <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+  <a href="index.html" class="font-serif font-bold text-lg">สมหญิง ใจดี</a>
+  <button id="mb" class="md:hidden p-2 text-2xl" aria-label="เปิดเมนู">☰</button>
+  <ul id="menu" class="hidden md:flex absolute md:static top-16 left-0 right-0 bg-blush md:bg-transparent flex-col md:flex-row p-4 md:p-0 gap-1 text-sm font-medium">
+   <li><a href="index.html" class="block px-4 py-2 rounded-full hover:bg-rose/10">หน้าแรก</a></li>
+   <li><a href="about.html" class="block px-4 py-2 rounded-full bg-rose text-white">ประวัติส่วนตัว</a></li>
+   <li><a href="projects.html" class="block px-4 py-2 rounded-full hover:bg-rose/10">ผลงาน</a></li>
+   <li><a href="activities.html" class="block px-4 py-2 rounded-full hover:bg-rose/10">กิจกรรมและเกียรติบัตร</a></li>
+   <li><a href="contact.html" class="block px-4 py-2 rounded-full hover:bg-rose/10">ติดต่อ</a></li>
+  </ul>
+ </nav>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 py-12 space-y-14">
+ <section class="grid md:grid-cols-5 gap-10 items-start">
+  <!-- [IMG-05] เปลี่ยนเป็นรูปบรรยากาศการเรียนหรือรูปถ่ายของคุณ: images/about.jpg -->
+  <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="บรรยากาศการเรียน" class="md:col-span-2 w-full aspect-square object-cover rounded-[2rem]">
+  <div class="md:col-span-3">
+   <h1 class="font-serif text-4xl font-bold">ประวัติส่วนตัว</h1>
+   <p class="mt-4 leading-8">ฉันชื่อสมหญิง ใจดี ชื่อเล่นหญิง อายุ 18 ปี เติบโตที่กรุงเทพฯ เริ่มสนใจการเขียนโปรแกรมตั้งแต่ ม.2 จากการลองทำเกมเล็กๆ ให้เพื่อนเล่น และตั้งแต่นั้นก็ใช้โค้ดแก้ปัญหาใกล้ตัวมาตลอด</p>
+   <h2 class="font-serif text-2xl font-bold mt-8">ข้อมูลการศึกษา</h2>
+   <dl class="mt-3 grid grid-cols-[auto,1fr] gap-x-6 gap-y-2">
+    <dt class="font-semibold">ปัจจุบัน</dt><dd>ม.6 แผนวิทย์-คณิต โรงเรียนสาธิตตัวอย่างวิทยา</dd>
+    <dt class="font-semibold">GPAX</dt><dd>3.85 (ถึงภาคเรียนที่ 5)</dd>
+    <dt class="font-semibold">ผลสอบ</dt><dd>TGAT 85 / TPAT3 78 / A-Level คณิต 1 82</dd>
+   </dl>
+  </div>
+ </section>
+
+ <section class="bg-lav rounded-3xl p-8 md:p-12">
+  <h2 class="font-serif text-2xl font-bold">Statement of Purpose</h2>
+  <p class="mt-4 leading-8 max-w-3xl">ฉันอยากเรียนวิทยาการคอมพิวเตอร์เพราะเชื่อว่าเทคโนโลยีที่ดีเริ่มจากการฟังปัญหาของคนจริงๆ โครงงานแยกขยะที่ทำในโรงเรียนสอนให้รู้ว่าโปรแกรมที่เก่งที่สุดไม่มีประโยชน์ ถ้าคนใช้ไม่เข้าใจ ฉันจึงอยากต่อยอดความรู้ด้านอัลกอริทึมและการออกแบบระบบ เพื่อสร้างเครื่องมือที่ชุมชนใช้ได้จริง และอยากเป็นพี่ที่ช่วยสอนน้องๆ ในมหาวิทยาลัยเหมือนที่ทำในค่ายโค้ดดิ้งของโรงเรียน</p>
+ </section>
+
+ <section>
+  <h2 class="font-serif text-2xl font-bold mb-6">ทักษะความสามารถ</h2>
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+   <div class="bg-white rounded-2xl p-5"><p class="text-3xl" aria-hidden="true">💻</p><h3 class="font-semibold mt-2">เขียนโปรแกรม</h3><p class="text-sm text-plum/70">Python, JavaScript, HTML/CSS</p></div>
+   <div class="bg-white rounded-2xl p-5"><p class="text-3xl" aria-hidden="true">🔬</p><h3 class="font-semibold mt-2">วิจัยเบื้องต้น</h3><p class="text-sm text-plum/70">ออกแบบการทดลอง วิเคราะห์ข้อมูล</p></div>
+   <div class="bg-white rounded-2xl p-5"><p class="text-3xl" aria-hidden="true">🗣️</p><h3 class="font-semibold mt-2">การนำเสนอ</h3><p class="text-sm text-plum/70">พูดต่อหน้าชุมชนและกรรมการ</p></div>
+   <div class="bg-white rounded-2xl p-5"><p class="text-3xl" aria-hidden="true">🌐</p><h3 class="font-semibold mt-2">ภาษาอังกฤษ</h3><p class="text-sm text-plum/70">IELTS 6.5</p></div>
+  </div>
+ </section>
+</main>
+
+<!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-plum text-white/90 py-8 text-sm">
+ <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row justify-between gap-2">
+  <p>© 2026 สมหญิง ใจดี | Student Portfolio</p>
+  <p>somying.jaidee@example.com</p>
+ </div>
+</footer>
+
+<script>
+document.getElementById('mb').onclick=()=>{const m=document.getElementById('menu');m.classList.toggle('hidden');m.classList.toggle('flex')};
+const FB='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#FBD5E3"/><text x="50%" y="50%" text-anchor="middle" fill="#3A2740" font-size="28">ใส่รูปของคุณที่นี่</text></svg>');
+document.querySelectorAll('img').forEach(i=>{const f=()=>{if(i.src!==FB)i.src=FB};i.addEventListener('error',f);if(i.complete&&i.naturalWidth===0)f()});
+</script>
+</body>
+</html>

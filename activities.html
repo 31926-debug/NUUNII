@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>กิจกรรมและเกียรติบัตร | Portfolio สมหญิง ใจดี</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{blush:'#FFF4F7',rose:'#C23A6F',plum:'#3A2740',lav:'#EDE4FA',petal:'#FBD5E3'},fontFamily:{serif:['"Noto Serif Thai"','serif'],sans:['Sarabun','sans-serif']}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-blush text-plum font-sans antialiased">
+
+<!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-blush/90 backdrop-blur border-b border-rose/20">
+ <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+  <a href="index.html" class="font-serif font-bold text-lg">สมหญิง ใจดี</a>
+  <button id="mb" class="md:hidden p-2 text-2xl" aria-label="เปิดเมนู">☰</button>
+  <ul id="menu" class="hidden md:flex absolute md:static top-16 left-0 right-0 bg-blush md:bg-transparent flex-col md:flex-row p-4 md:p-0 gap-1 text-sm font-medium">
+   <li><a href="index.html" class="block px-4 py-2 rounded-full hover:bg-rose/10">หน้าแรก</a></li>
+   <li><a href="about.html" class="block px-4 py-2 rounded-full hover:bg-rose/10">ประวัติส่วนตัว</a></li>
+   <li><a href="projects.html" class="block px-4 py-2 rounded-full hover:bg-rose/10">ผลงาน</a></li>
+   <li><a href="activities.html" class="block px-4 py-2 rounded-full bg-rose text-white">กิจกรรมและเกียรติบัตร</a></li>
+   <li><a href="contact.html" class="block px-4 py-2 rounded-full hover:bg-rose/10">ติดต่อ</a></li>
+  </ul>
+ </nav>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 py-12 space-y-16">
+ <section>
+  <h1 class="font-serif text-4xl font-bold">กิจกรรม</h1>
+  <p class="mt-2 text-plum/80">ค่ายวิชาการ จิตอาสา และกิจกรรมที่ได้ลงมือทำจริง คลิกที่รูปเพื่อขยาย</p>
+  <div class="mt-8 grid grid-cols-2 md:grid-cols-3 gap-4">
+   <figure>
+    <!-- [IMG-12] เปลี่ยนเป็นรูปกิจกรรมที่ 1: images/activity1.jpg -->
+    <img data-lb src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="ค่ายวิชาการคอมพิวเตอร์" class="w-full aspect-video object-cover rounded-2xl cursor-zoom-in">
+    <figcaption class="text-sm mt-2">ค่ายวิชาการคอมพิวเตอร์ ม.5</figcaption>
+   </figure>
+   <figure>
+    <!-- [IMG-13] เปลี่ยนเป็นรูปกิจกรรมที่ 2: images/activity2.jpg -->
+    <img data-lb src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80" alt="สอนน้องเขียนโปรแกรม" class="w-full aspect-video object-cover rounded-2xl cursor-zoom-in">
+    <figcaption class="text-sm mt-2">สอนน้อง ป.5 เขียนโปรแกรม</figcaption>
+   </figure>
+   <figure>
+    <!-- [IMG-14] เปลี่ยนเป็นรูปกิจกรรมที่ 3: images/activity3.jpg -->
+    <img data-lb src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80" alt="กิจกรรมในห้องเรียน" class="w-full aspect-video object-cover rounded-2xl cursor-zoom-in">
+    <figcaption class="text-sm mt-2">ติวเพื่อนก่อนสอบกลางภาค</figcaption>
+   </figure>
+   <figure>
+    <!-- [IMG-15] เปลี่ยนเป็นรูปกิจกรรมที่ 4: images/activity4.jpg -->
+    <img data-lb src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80" alt="ฟังบรรยายพิเศษ" class="w-full aspect-video object-cover rounded-2xl cursor-zoom-in">
+    <figcaption class="text-sm mt-2">บรรยายพิเศษที่มหาวิทยาลัย</figcaption>
+   </figure>
+   <figure>
+    <!-- [IMG-16] เปลี่ยนเป็นรูปกิจกรรมที่ 5: images/activity5.jpg -->
+    <img data-lb src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80" alt="ประชุมทีมโครงการ" class="w-full aspect-video object-cover rounded-2xl cursor-zoom-in">
+    <figcaption class="text-sm mt-2">ประชุมทีมจัดงาน TEDx Youth</figcaption>
+   </figure>
+   <figure>
+    <!-- [IMG-17] เปลี่ยนเป็นรูปกิจกรรมที่ 6: images/activity6.jpg -->
+    <img data-lb src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=800&q=80" alt="จิตอาสา" class="w-full aspect-video object-cover rounded-2xl cursor-zoom-in">
+    <figcaption class="text-sm mt-2">จิตอาสาห้องสมุดเคลื่อนที่</figcaption>
+   </figure>
+  </div>
+ </section>
+
+ <section class="bg-lav rounded-3xl p-6 md:p-10">
+  <h2 class="font-serif text-3xl font-bold">เกียรติบัตร</h2>
+  <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-4">
+   <figure>
+    <!-- [IMG-18] เปลี่ยนเป็นรูปเกียรติบัตรที่ 1: images/cert1.jpg -->
+    <img data-lb src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรโครงงานวิทยาศาสตร์" class="w-full aspect-square object-cover rounded-xl cursor-zoom-in">
+    <figcaption class="text-sm mt-2">ชนะเลิศโครงงานวิทยาศาสตร์ ระดับเขตพื้นที่</figcaption>
+   </figure>
+   <figure>
+    <!-- [IMG-19] เปลี่ยนเป็นรูปเกียรติบัตรที่ 2: images/cert2.jpg -->
+    <img data-lb src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรค่ายวิชาการ" class="w-full aspect-square object-cover rounded-xl cursor-zoom-in">
+    <figcaption class="text-sm mt-2">ผ่านการอบรมค่ายวิชาการคอมพิวเตอร์</figcaption>
+   </figure>
+   <figure>
+    <!-- [IMG-20] เปลี่ยนเป็นรูปเกียรติบัตรที่ 3: images/cert3.jpg -->
+    <img data-lb src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรภาษาอังกฤษ" class="w-full aspect-square object-cover rounded-xl cursor-zoom-in">
+    <figcaption class="text-sm mt-2">ผลสอบ IELTS 6.5</figcaption>
+   </figure>
+   <figure>
+    <!-- [IMG-21] เปลี่ยนเป็นรูปเกียรติบัตรที่ 4: images/cert4.jpg -->
+    <img data-lb src="https://images.unsplash.com/photo-1488190211105-8b0e65b80b4e?auto=format&fit=crop&w=800&q=80" alt="เกียรติบัตรจิตอาสา" class="w-full aspect-square object-cover rounded-xl cursor-zoom-in">
+    <figcaption class="text-sm mt-2">จิตอาสาพัฒนาห้องสมุด 60 ชั่วโมง</figcaption>
+   </figure>
+  </div>
+ </section>
+</main>
+
+<!-- ===== LIGHTBOX ===== -->
+<div id="lb" class="hidden fixed inset-0 z-50 bg-plum/90 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="ดูรูปขนาดใหญ่">
+ <button id="lc" class="absolute top-4 right-4 w-11 h-11 rounded-full bg-white text-plum text-xl font-bold" aria-label="ปิด">✕</button>
+ <img id="li" src="" alt="" class="max-h-[85vh] max-w-full rounded-xl object-contain">
+</div>
+
+<!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-plum text-white/90 py-8 text-sm">
+ <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row justify-between gap-2">
+  <p>© 2026 สมหญิง ใจดี | Student Portfolio</p>
+  <p>somying.jaidee@example.com</p>
+ </div>
+</footer>
+
+<script>
+document.getElementById('mb').onclick=()=>{const m=document.getElementById('menu');m.classList.toggle('hidden');m.classList.toggle('flex')};
+const FB='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#FBD5E3"/><text x="50%" y="50%" text-anchor="middle" fill="#3A2740" font-size="28">ใส่รูปของคุณที่นี่</text></svg>');
+document.querySelectorAll('img').forEach(i=>{const f=()=>{if(i.src!==FB)i.src=FB};i.addEventListener('error',f);if(i.complete&&i.naturalWidth===0)f()});
+
+// Lightbox
+const lb=document.getElementById('lb'),li=document.getElementById('li');
+document.querySelectorAll('img[data-lb]').forEach(i=>{i.tabIndex=0;
+ const open=()=>{li.src=i.src===FB?FB:i.src.replace(/w=\d+/,'w=1600');li.alt=i.alt;lb.classList.remove('hidden');document.getElementById('lc').focus()};
+ i.onclick=open;i.onkeydown=e=>{if(e.key==='Enter')open()};
+});
+const close=()=>lb.classList.add('hidden');
+document.getElementById('lc').onclick=close;
+lb.onclick=e=>{if(e.target===lb)close()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+</script>
+</body>
+</html>

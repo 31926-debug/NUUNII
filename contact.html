@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ติดต่อ | Portfolio สมหญิง ใจดี</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{blush:'#FFF4F7',rose:'#C23A6F',plum:'#3A2740',lav:'#EDE4FA',petal:'#FBD5E3'},fontFamily:{serif:['"Noto Serif Thai"','serif'],sans:['Sarabun','sans-serif']}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@600;700&family=Sarabun:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="bg-blush text-plum font-sans antialiased">
+
+<!-- ===== NAVBAR (เหมือนกันทุกหน้า) ===== -->
+<header class="sticky top-0 z-40 bg-blush/90 backdrop-blur border-b border-rose/20">
+ <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+  <a href="index.html" class="font-serif font-bold text-lg">สมหญิง ใจดี</a>
+  <button id="mb" class="md:hidden p-2 text-2xl" aria-label="เปิดเมนู">☰</button>
+  <ul id="menu" class="hidden md:flex absolute md:static top-16 left-0 right-0 bg-blush md:bg-transparent flex-col md:flex-row p-4 md:p-0 gap-1 text-sm font-medium">
+   <li><a href="index.html" class="block px-4 py-2 rounded-full hover:bg-rose/10">หน้าแรก</a></li>
+   <li><a href="about.html" class="block px-4 py-2 rounded-full hover:bg-rose/10">ประวัติส่วนตัว</a></li>
+   <li><a href="projects.html" class="block px-4 py-2 rounded-full hover:bg-rose/10">ผลงาน</a></li>
+   <li><a href="activities.html" class="block px-4 py-2 rounded-full hover:bg-rose/10">กิจกรรมและเกียรติบัตร</a></li>
+   <li><a href="contact.html" class="block px-4 py-2 rounded-full bg-rose text-white">ติดต่อ</a></li>
+  </ul>
+ </nav>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 py-12">
+ <h1 class="font-serif text-4xl font-bold">ติดต่อ</h1>
+ <p class="mt-2 text-plum/80">ส่งข้อความหรือสแกน QR Code ได้เลย ตอบกลับภายใน 2 วัน</p>
+
+ <div class="mt-10 grid md:grid-cols-2 gap-10">
+  <section>
+   <ul class="space-y-3 text-lg">
+    <li><span class="font-semibold">อีเมล:</span> <a class="underline" href="mailto:somying.jaidee@example.com">somying.jaidee@example.com</a></li>
+    <li><span class="font-semibold">โทรศัพท์:</span> <a class="underline" href="tel:0812345678">081-234-5678</a></li>
+    <li><span class="font-semibold">Line:</span> @somying.j</li>
+    <li><span class="font-semibold">Instagram:</span> @somying.codes</li>
+   </ul>
+   <div class="mt-8 grid grid-cols-2 gap-4 max-w-sm">
+    <figure class="bg-white rounded-2xl p-3 text-center">
+     <!-- [IMG-22] เปลี่ยนเป็น QR Code Line ของคุณ: images/qr-line.png (รูปนี้สร้างจาก api.qrserver.com ไม่ใช่ Unsplash เพราะ Unsplash ไม่มีรูป QR) -->
+     <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://line.me/ti/p/~somying.j" alt="QR Code Line" class="w-full aspect-square object-cover">
+     <figcaption class="text-sm mt-2">Line</figcaption>
+    </figure>
+    <figure class="bg-white rounded-2xl p-3 text-center">
+     <!-- [IMG-23] เปลี่ยนเป็น QR Code Instagram ของคุณ: images/qr-ig.png -->
+     <img src="https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=https://instagram.com/somying.codes" alt="QR Code Instagram" class="w-full aspect-square object-cover">
+     <figcaption class="text-sm mt-2">Instagram</figcaption>
+    </figure>
+   </div>
+  </section>
+
+  <section class="bg-white rounded-3xl p-6 md:p-8">
+   <form id="cf" class="space-y-4">
+    <div><label for="n" class="block font-semibold mb-1">ชื่อ</label>
+     <input id="n" required class="w-full rounded-xl border border-plum/30 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-rose"></div>
+    <div><label for="e" class="block font-semibold mb-1">อีเมล</label>
+     <input id="e" type="email" required class="w-full rounded-xl border border-plum/30 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-rose"></div>
+    <div><label for="m" class="block font-semibold mb-1">ข้อความ</label>
+     <textarea id="m" rows="5" required class="w-full rounded-xl border border-plum/30 px-4 py-3 focus:outline-none focus:ring-2 focus:ring-rose"></textarea></div>
+    <button class="px-8 py-3 rounded-full bg-rose text-white font-semibold hover:bg-plum transition">ส่งข้อความ</button>
+    <p id="ok" class="hidden text-rose font-semibold" role="status">ส่งข้อความแล้ว ขอบคุณที่ติดต่อมา</p>
+   </form>
+  </section>
+ </div>
+</main>
+
+<!-- ===== FOOTER (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-plum text-white/90 py-8 text-sm">
+ <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row justify-between gap-2">
+  <p>© 2026 สมหญิง ใจดี | Student Portfolio</p>
+  <p>somying.jaidee@example.com</p>
+ </div>
+</footer>
+
+<script>
+document.getElementById('mb').onclick=()=>{const m=document.getElementById('menu');m.classList.toggle('hidden');m.classList.toggle('flex')};
+const FB='data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><rect width="100%" height="100%" fill="#FBD5E3"/><text x="50%" y="50%" text-anchor="middle" fill="#3A2740" font-size="28">ใส่รูปของคุณที่นี่</text></svg>');
+document.querySelectorAll('img').forEach(i=>{const f=()=>{if(i.src!==FB)i.src=FB};i.addEventListener('error',f);if(i.complete&&i.naturalWidth===0)f()});
+
+// ฟอร์มนี้ยังเป็นตัวอย่าง (ไม่ได้ส่งข้อมูลจริง)
+// ถ้าต้องการให้ส่งอีเมลจริง ให้สมัคร Formspree/Web3Forms แล้วใส่ URL ลง fetch() ตรงนี้
+document.getElementById('cf').addEventListener('submit',e=>{
+ e.preventDefault();
+ document.getElementById('ok').classList.remove('hidden');
+ e.target.reset();
+});
+</script>
+</body>
+</html>
